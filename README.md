@@ -5,8 +5,8 @@ Data Analyst (BI & AI Automation) in Abu Dhabi. I turn messy business data into 
 ### What I work on
 - **Power BI dashboards** for a 3-branch documentation firm with 1,000+ active corporate clients. Reporting is now 40% more efficient.
 - **AI automation with Python and Claude.** Attestation letters went from ~15 minutes to ~3 minutes each.
-- **Expiry Desk**, a document-renewal tracker I built with Claude Code. 20 staff use it, for 120+ corporate clients.
-- **Office Workflow System**, built with Claude Code. It follows each visa application and company document from front desk to labour to immigration. In daily use on 15 office computers across 34 client companies, and saves an estimated 30% of the time spent finding files.
+- **Expiry Desk**, a document-renewal tracker I built with Claude Code. 22 staff use it, for 130+ corporate clients.
+- **Office Workflow System**, built with Claude Code. It follows each visa application and company document from front desk to labour to immigration. In daily use by 22 staff at our main branch across 130+ client companies, and saves an estimated 30% of the time spent finding files.
 
 ### Projects
 | Project | What it shows | Tools |
